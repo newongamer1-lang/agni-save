@@ -19,8 +19,8 @@ window.RIDER = {
 
   // Emergency contacts (add or remove as many as you like)
   emergencyContacts: [
-    { name: "Anuska DC", relation: "friend", phone: "+9779868135259" },
-    { name: "Ram Sharma",  relation: "Brother", phone: "+9779761580553" }
+    { name: "Anuska DC", relation: "friend", phone: "+9779762101260" },
+    { name: "Laxmi Poudel",  relation: "friend", phone: "+9779705544404" }
   ],
 
   // Public emergency numbers (Nepal defaults - change for your country)
