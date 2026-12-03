@@ -7,12 +7,12 @@ window.RIDER = {
   name: "Agni jwala bk",
   photo: "",                    // optional: "photo.jpg" (put file in this folder)
   bloodGroup: "A+",
-  dob: "1998-05-14",            // YYYY-MM-DD  (age is calculated automatically)
+  dob: "2007-03-16",            // YYYY-MM-DD  (age is calculated automatically)
   personalPhone: "+9779767012921",
   bikeNumber: "Ba 12 Pa 3456",  // optional
 
   // Medical info (optional) - very useful for paramedics
-  allergies: "Penicillin",
+  allergies: "None",
   conditions: "None",
   medications: "",
   notes: "Organ donor",
