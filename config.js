@@ -21,6 +21,7 @@ window.RIDER = {
   emergencyContacts: [
     { name: "Anuska DC", relation: "friend", phone: "+9779762101260" },
     { name: "Laxmi Poudel",  relation: "friend", phone: "+9779705544404" },
+      { name: "Sneha sunar",  relation: "friend", phone: "+9779844081111" },
     { name: "Police",  relation: "Police", phone: "100" }
     
   ],
